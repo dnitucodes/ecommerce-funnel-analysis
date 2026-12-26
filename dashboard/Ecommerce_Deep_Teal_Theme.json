@@ -1,0 +1,77 @@
+{
+  "name": "E-Commerce Portfolio - Deep Teal",
+  "dataColors": [
+    "#0F2C33",
+    "#21616A",
+    "#2E9CA0",
+    "#EFA00F",
+    "#533946",
+    "#E6D1B4"
+  ],
+  "background": "#0F2C33",
+  "foreground": "#E6D1B4",
+  "tableAccent": "#2E9CA0",
+  "good": "#2E9CA0",
+  "neutral": "#EFA00F",
+  "bad": "#533946",
+  "maximum": "#2E9CA0",
+  "center": "#21616A",
+  "minimum": "#0F2C33",
+  "null": "#E6D1B4",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#E6D1B4"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#E6D1B4"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#E6D1B4"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#EFA00F"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 14,
+            "color": {
+              "solid": {
+                "color": "#E6D1B4"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#21616A"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}
